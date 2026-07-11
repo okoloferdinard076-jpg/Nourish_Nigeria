@@ -1,0 +1,6 @@
+{
+  "name": "Nourish - Personalized Health & Wellness Platform",
+  "description": "Personalized health and food guidance for Nigerians managing diabetes, hypertension, and wellness — using the local dishes you already love.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
